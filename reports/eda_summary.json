@@ -1,0 +1,25 @@
+{
+  "delivered_orders": 96470,
+  "late_orders": 6534,
+  "late_pct": 6.77,
+  "avg_delivery_days": 12.6,
+  "avg_promised_days": 23.7,
+  "peak_month": {
+    "month": "2018-03",
+    "late_pct": 18.96
+  },
+  "worst_state": {
+    "state": "AL",
+    "late_pct": 21.41,
+    "orders": 397
+  },
+  "best_state": {
+    "state": "AM",
+    "late_pct": 2.76,
+    "orders": 145
+  },
+  "late_pct_distance_lt_300km": 4.79,
+  "late_pct_distance_gt_1500km": 11.6,
+  "avg_review_on_time": 4.29,
+  "avg_review_late": 2.27
+}

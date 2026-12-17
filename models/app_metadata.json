@@ -1,0 +1,531 @@
+{
+ "model_name": "Logistic Regression",
+ "threshold": 0.713,
+ "base_rate_pct": 6.77,
+ "metrics_test": {
+  "roc_auc": 0.66,
+  "pr_auc": 0.0806,
+  "threshold": 0.713,
+  "precision": 0.0742,
+  "recall": 0.2403,
+  "f1": 0.1134,
+  "top10pct_capture": 0.1984,
+  "confusion": {
+   "tn": 11993,
+   "fp": 1858,
+   "fn": 471,
+   "tp": 149
+  }
+ },
+ "baseline_test": {
+  "roc_auc": 0.4392,
+  "pr_auc": 0.0431,
+  "threshold": 0.1074,
+  "precision": 0.0403,
+  "recall": 0.2129,
+  "f1": 0.0678,
+  "top10pct_capture": 0.0952,
+  "confusion": {
+   "tn": 10711,
+   "fp": 3140,
+   "fn": 488,
+   "tp": 132
+  }
+ },
+ "split": {
+  "train_rows": 67529,
+  "val_rows": 14470,
+  "test_rows": 14471,
+  "train_until": "2018-04-15",
+  "test_from": "2018-06-21",
+  "test_until": "2018-08-29"
+ },
+ "customer_states": [
+  "AC",
+  "AL",
+  "AM",
+  "AP",
+  "BA",
+  "CE",
+  "DF",
+  "ES",
+  "GO",
+  "MA",
+  "MG",
+  "MS",
+  "MT",
+  "PA",
+  "PB",
+  "PE",
+  "PI",
+  "PR",
+  "RJ",
+  "RN",
+  "RO",
+  "RR",
+  "RS",
+  "SC",
+  "SE",
+  "SP",
+  "TO"
+ ],
+ "seller_states": [
+  "AM",
+  "BA",
+  "CE",
+  "DF",
+  "ES",
+  "GO",
+  "MA",
+  "MG",
+  "MS",
+  "MT",
+  "PA",
+  "PB",
+  "PE",
+  "PI",
+  "PR",
+  "RJ",
+  "RN",
+  "RO",
+  "RS",
+  "SC",
+  "SE",
+  "SP"
+ ],
+ "categories": [
+  "bed_bath_table",
+  "health_beauty",
+  "sports_leisure",
+  "computers_accessories",
+  "furniture_decor",
+  "housewares",
+  "watches_gifts",
+  "telephony",
+  "auto",
+  "toys",
+  "cool_stuff",
+  "garden_tools",
+  "perfumery",
+  "baby",
+  "electronics",
+  "stationery",
+  "fashion_bags_accessories",
+  "pet_shop",
+  "unknown",
+  "office_furniture",
+  "consoles_games",
+  "luggage_accessories",
+  "home_appliances",
+  "construction_tools_construction",
+  "musical_instruments",
+  "small_appliances",
+  "books_general_interest",
+  "home_construction",
+  "food",
+  "furniture_living_room",
+  "home_confort",
+  "audio",
+  "drinks",
+  "market_place",
+  "books_technical",
+  "air_conditioning",
+  "kitchen_dining_laundry_garden_furniture",
+  "fashion_shoes",
+  "construction_tools_lights",
+  "industry_commerce_and_business",
+  "home_appliances_2",
+  "food_drink",
+  "fixed_telephony",
+  "art",
+  "costruction_tools_garden",
+  "agro_industry_and_commerce",
+  "computers",
+  "construction_tools_safety",
+  "signaling_and_security",
+  "christmas_supplies",
+  "fashion_underwear_beach",
+  "fashion_male_clothing",
+  "costruction_tools_tools",
+  "furniture_bedroom",
+  "tablets_printing_image",
+  "small_appliances_home_oven_and_coffee",
+  "cine_photo",
+  "dvds_blu_ray",
+  "books_imported",
+  "party_supplies",
+  "furniture_mattress_and_upholstery",
+  "music",
+  "fashio_female_clothing",
+  "flowers",
+  "fashion_sport",
+  "diapers_and_hygiene",
+  "home_comfort_2",
+  "arts_and_craftmanship",
+  "portateis_cozinha_e_preparadores_de_alimentos",
+  "la_cuisine",
+  "cds_dvds_musicals",
+  "pc_gamer",
+  "fashion_childrens_clothes",
+  "security_and_services"
+ ],
+ "defaults": {
+  "total_price": 86.5,
+  "total_freight": 17.17,
+  "total_weight_g": 750,
+  "total_volume_cm3": 7250,
+  "estimated_delivery_days": 23,
+  "handling_days": 6.0,
+  "purchase_hour": 15,
+  "same_state_distance_km": 97.0
+ },
+ "state_centres": {
+  "AC": [
+   -9.9688,
+   -67.8288
+  ],
+  "AL": [
+   -9.633,
+   -35.7548
+  ],
+  "AM": [
+   -3.0936,
+   -60.0102
+  ],
+  "AP": [
+   0.0335,
+   -51.07
+  ],
+  "BA": [
+   -12.9405,
+   -38.5119
+  ],
+  "CE": [
+   -3.7855,
+   -38.5801
+  ],
+  "DF": [
+   -15.8262,
+   -47.9738
+  ],
+  "ES": [
+   -20.292,
+   -40.3418
+  ],
+  "GO": [
+   -16.6949,
+   -49.267
+  ],
+  "MA": [
+   -2.5146,
+   -44.244
+  ],
+  "MG": [
+   -19.9288,
+   -44.0319
+  ],
+  "MS": [
+   -20.4763,
+   -54.6112
+  ],
+  "MT": [
+   -15.5651,
+   -56.0524
+  ],
+  "PA": [
+   -1.4503,
+   -48.4739
+  ],
+  "PB": [
+   -7.1178,
+   -34.9116
+  ],
+  "PE": [
+   -8.1154,
+   -34.9361
+  ],
+  "PI": [
+   -5.0895,
+   -42.7663
+  ],
+  "PR": [
+   -25.3442,
+   -51.1413
+  ],
+  "RJ": [
+   -22.8783,
+   -43.2262
+  ],
+  "RN": [
+   -5.8402,
+   -35.2399
+  ],
+  "RO": [
+   -9.8984,
+   -63.5719
+  ],
+  "RR": [
+   2.8214,
+   -60.6803
+  ],
+  "RS": [
+   -29.896,
+   -51.2123
+  ],
+  "SC": [
+   -27.0578,
+   -49.0244
+  ],
+  "SE": [
+   -10.9288,
+   -37.0701
+  ],
+  "SP": [
+   -23.4898,
+   -46.704
+  ],
+  "TO": [
+   -10.1989,
+   -48.325
+  ]
+ },
+ "state_late_rates": [
+  {
+   "state": "AC",
+   "orders": 80,
+   "late_pct": 3.75
+  },
+  {
+   "state": "AL",
+   "orders": 397,
+   "late_pct": 21.41
+  },
+  {
+   "state": "AM",
+   "orders": 145,
+   "late_pct": 2.76
+  },
+  {
+   "state": "AP",
+   "orders": 67,
+   "late_pct": 2.99
+  },
+  {
+   "state": "BA",
+   "orders": 3256,
+   "late_pct": 12.16
+  },
+  {
+   "state": "CE",
+   "orders": 1279,
+   "late_pct": 13.76
+  },
+  {
+   "state": "DF",
+   "orders": 2080,
+   "late_pct": 5.67
+  },
+  {
+   "state": "ES",
+   "orders": 1995,
+   "late_pct": 10.73
+  },
+  {
+   "state": "GO",
+   "orders": 1957,
+   "late_pct": 6.54
+  },
+  {
+   "state": "MA",
+   "orders": 717,
+   "late_pct": 17.43
+  },
+  {
+   "state": "MG",
+   "orders": 11354,
+   "late_pct": 4.57
+  },
+  {
+   "state": "MS",
+   "orders": 701,
+   "late_pct": 9.7
+  },
+  {
+   "state": "MT",
+   "orders": 886,
+   "late_pct": 5.98
+  },
+  {
+   "state": "PA",
+   "orders": 946,
+   "late_pct": 11.21
+  },
+  {
+   "state": "PB",
+   "orders": 517,
+   "late_pct": 10.44
+  },
+  {
+   "state": "PE",
+   "orders": 1593,
+   "late_pct": 9.6
+  },
+  {
+   "state": "PI",
+   "orders": 476,
+   "late_pct": 13.87
+  },
+  {
+   "state": "PR",
+   "orders": 4923,
+   "late_pct": 4.04
+  },
+  {
+   "state": "RJ",
+   "orders": 12350,
+   "late_pct": 12.11
+  },
+  {
+   "state": "RN",
+   "orders": 474,
+   "late_pct": 9.28
+  },
+  {
+   "state": "RO",
+   "orders": 243,
+   "late_pct": 2.88
+  },
+  {
+   "state": "RS",
+   "orders": 5344,
+   "late_pct": 6.08
+  },
+  {
+   "state": "SC",
+   "orders": 3546,
+   "late_pct": 8.21
+  },
+  {
+   "state": "SE",
+   "orders": 335,
+   "late_pct": 15.22
+  },
+  {
+   "state": "SP",
+   "orders": 40494,
+   "late_pct": 4.49
+  },
+  {
+   "state": "TO",
+   "orders": 274,
+   "late_pct": 9.85
+  }
+ ],
+ "monthly_late_rates": [
+  {
+   "month": "2016-10",
+   "orders": 265,
+   "late_pct": 0.75
+  },
+  {
+   "month": "2017-01",
+   "orders": 750,
+   "late_pct": 2.93
+  },
+  {
+   "month": "2017-02",
+   "orders": 1653,
+   "late_pct": 2.96
+  },
+  {
+   "month": "2017-03",
+   "orders": 2546,
+   "late_pct": 4.56
+  },
+  {
+   "month": "2017-04",
+   "orders": 2303,
+   "late_pct": 6.56
+  },
+  {
+   "month": "2017-05",
+   "orders": 3545,
+   "late_pct": 2.99
+  },
+  {
+   "month": "2017-06",
+   "orders": 3135,
+   "late_pct": 3.03
+  },
+  {
+   "month": "2017-07",
+   "orders": 3872,
+   "late_pct": 2.79
+  },
+  {
+   "month": "2017-08",
+   "orders": 4193,
+   "late_pct": 2.91
+  },
+  {
+   "month": "2017-09",
+   "orders": 4150,
+   "late_pct": 4.39
+  },
+  {
+   "month": "2017-10",
+   "orders": 4478,
+   "late_pct": 4.18
+  },
+  {
+   "month": "2017-11",
+   "orders": 7288,
+   "late_pct": 12.4
+  },
+  {
+   "month": "2017-12",
+   "orders": 5513,
+   "late_pct": 7.46
+  },
+  {
+   "month": "2018-01",
+   "orders": 7069,
+   "late_pct": 5.7
+  },
+  {
+   "month": "2018-02",
+   "orders": 6555,
+   "late_pct": 14.13
+  },
+  {
+   "month": "2018-03",
+   "orders": 7003,
+   "late_pct": 18.96
+  },
+  {
+   "month": "2018-04",
+   "orders": 6798,
+   "late_pct": 4.5
+  },
+  {
+   "month": "2018-05",
+   "orders": 6749,
+   "late_pct": 6.56
+  },
+  {
+   "month": "2018-06",
+   "orders": 6096,
+   "late_pct": 1.16
+  },
+  {
+   "month": "2018-07",
+   "orders": 6156,
+   "late_pct": 3.38
+  },
+  {
+   "month": "2018-08",
+   "orders": 6351,
+   "late_pct": 6.19
+  }
+ ]
+}
